@@ -37,8 +37,7 @@ All the information required by RIV, which doesn't have specific fields in Zoter
    
 
 ### Import / Export
-Zotero seems to use [CSL JSON][csljson] as its internal format. Thsu we should transform Biblio-XML (UFAL internal results) and any other formats partners use for their publications to it. After gathering the partners' results in Zotero this way and adding the user results directl to Zotero from web, we again use CSL JSON for the export from Zotero. Then this exported JSON shall be transformed to the RIV-XML for the official submission of the results.
-
+We transform Biblio-XML (UFAL internal results) and any other formats partners use for their publications into CSL JSON for import. After gathering the partners' results in Zotero this way and adding the user results directly to Zotero from web, we again use CSL JSON for the export from Zotero. Then this exported JSON shall is to the RIV-XML for the official submission of the results.
 
 ### Zotero Connector
 A [Browser Plugin][3] can be very useful for gathering user results. When installed, it tries to parse web pages and see whether they are publication results. E.g. [ACL Anthology][5] or [CEEL][6] support this perfectly, which means that once you find the publication result here, it takes just one click to have a perfect bibliographic record for it in your library.
@@ -47,6 +46,7 @@ A [Browser Plugin][3] can be very useful for gathering user results. When instal
 ## Problems
 - `@misc` type from the BibTex, which it seems that biblio produces for both data and software, is converted to the `Book` type in Zotero.
     - For now I have moved software to the `software` type and datasets to `Document`. More info on the [status of datasets in Zotero][7]:  It seems that full support for datasets should be in Zotero 5.1. More interesting information is [in this discussion][8]
+- For now we export everything only as 'other' result type.
 
 [1]: https://www.zotero.org/groups/LINDAT
 [2]: https://www.zotero.org/support/kb/importing_standardized_formats
