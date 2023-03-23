@@ -27,8 +27,8 @@ We use Zotero, a web-based bibliography management system that has a **groups** 
 #### For all additional information we use the field **Extra**. 
 All the information required by RIV, which doesn't have specific fields in Zotero, is written into Extra. Each field is written on its own line in the format `key:value` as follows:
 - If language ≠ English, then English Title and Abstract are required. 
-    - `title: English Title` 
-    - `abstract: English Abstract`
+    - `title_EN: English Title` 
+    - `abstract_EN: English Abstract`
 - Keywords: Each record must have ≥ 1 keyword. 
     - English only
     - `kw: keyword1, keyword two, keyword3`
