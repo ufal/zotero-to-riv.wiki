@@ -26,6 +26,18 @@ We use Zotero, a web-based bibliography management system that has a **groups** 
 
 #### For all additional information we use the field **Extra**. 
 All the information required by RIV, which doesn't have specific fields in Zotero, is written into Extra. Each field is written on its own line in the format `key:value` as follows:
+- If the publication is in WOS and/or Scopus (we want to report it as `Journal with Impact`):
+    - `isbn: ISBN number`
+    - `issn: ISSN number`
+    - `eid: EID code from Scopus`
+    - `wos: WOS code`
+
+All of these are required, if they exist. 
+
+_**WOS Code:**_ The 15-digit number identifying the publication (journal article, paper in proceedings) in the Web of Science (maintained by Clarivate Analytics at [webofknowledge.com](http://apps.webofknowledge.com/WOS_GeneralSearch_input.do?product=WOS&search_mode=GeneralSearch), accessible from university IP adresses only). The code must be filled in for all journal articles and conference papers that have it (required by the administrators of the RIV database). Note that there is a delay between issuing a work and its indexation by WoS, so you may not be able to find your paper there today but you may succeed half a year later. When searching the Web of Science for author names, note that their database uses initials (as opposed to full given names) and that all accents are stripped off. Thus, search for “hajicova e*”, not “Hajičová Eva” or the like. When the publication is found, open its full record, look for the section Document Information and specifically for the field Accession Number. Its value should be “WOS:” and 15 digits. Copy the digits here (without “WOS:”).
+
+_**Scopus EID Code:**_ The code identifying the publication (journal article, paper in proceedings) in the Scopus database (http://www.scopus.com/, accessible from university IP adresses only). The code must be filled in for all journal articles and conference papers that have it (required by the administrators of the RIV database). Note that there is a delay between issuing a work and its indexation by Scopus, so you may not be able to find your paper there today but you may succeed half a year later. When the publication is found, inspect the URL of its full record. There is a parameter in the form “eid=2-s2.0-84942566906”. Copy the part after the equals-to sign and before the next ampersand or the end of the URL.
+
 - If language ≠ English, then English Title and Abstract are required. 
     - `title_EN: English Title` 
     - `abstract_EN: English Abstract`
